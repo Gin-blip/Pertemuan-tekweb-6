@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Tailwind CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#2563eb',
+            'secondary': '#1e40af',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+<header class="sticky top-0 z-50 bg-white shadow">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+    <a href="#home" class="text-xl font-bold text-primary">Brian<span class="text-gray-800">.dev</span></a>
+
+    <ul class="hidden items-center gap-8 md:flex">
+      <li><a href="#home" class="font-medium hover:text-primary">Home</a></li>
+      <li><a href="#tentang" class="font-medium hover:text-primary">Tentang</a></li>
+      <li><a href="#proyek" class="font-medium hover:text-primary">Proyek</a></li>
+      <li><a href="#kontak" class="font-medium hover:text-primary">Kontak</a></li>
+    </ul>
+
+    <button id="menuBtn" aria-label="Buka menu"
+            class="rounded p-2 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary md:hidden">
+      <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </nav>
+
+  <ul id="mobileMenu" class="hidden border-t px-4 pb-4 md:hidden">
+    <li><a href="#home" class="block rounded px-3 py-3 hover:bg-gray-100">Home</a></li>
+    <li><a href="#tentang" class="block rounded px-3 py-3 hover:bg-gray-100">Tentang</a></li>
+    <li><a href="#proyek" class="block rounded px-3 py-3 hover:bg-gray-100">Proyek</a></li>
+    <li><a href="#kontak" class="block rounded px-3 py-3 hover:bg-gray-100">Kontak</a></li>
+  </ul>
+
+   <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+</header>
+
+<section id="home" class="bg-gradient-to-br from-gray-900 via-gray-800 to-secondary text-white">
+  <div class="mx-auto flex max-w-6xl flex-col items-center px-4 py-20 text-center md:py-28">
+
+    <div class="flex h-32 w-32 items-center justify-center rounded-full bg-primary text-4xl font-bold ring-4 ring-white/20 md:h-40 md:w-40 md:text-5xl">
+      MS
+    </div>
+
+    <h1 class="mt-8 text-4xl font-extrabold sm:text-5xl lg:text-6xl">Muhammad Sabriannov</h1>
+    <p class="mt-4 text-lg text-gray-300 sm:text-xl">Front-End Developer | UI Designer</p>
+
+    <div class="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row">
+      <a href="#proyek"
+         class="rounded-lg bg-primary px-8 py-3 font-semibold hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-white active:scale-95">
+        Lihat Proyek
+      </a>
+      <a href="#kontak"
+         class="rounded-lg border border-white/40 px-8 py-3 font-semibold hover:bg-white hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-white active:scale-95">
+        Hubungi Saya
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="tentang" class="mx-auto max-w-6xl px-4 py-16 md:py-24">
+  <h2 class="text-3xl font-bold">Tentang Saya</h2>
+
+  <div class="mt-10 grid gap-12 md:grid-cols-2">
+    <div class="space-y-4 leading-relaxed">
+      <p>Halo, saya Muhammad Sabriannov, mahasiswa Sistem Informasi di Universitas Ahmad Dahlan yang berfokus pada pengembangan aplikasi web, arsitektur basis data, dan analisis proses bisnis.</p>
+      <p>Saya terbiasa menerjemahkan kebutuhan operasional menjadi sistem yang terstruktur mulai dari pemodelan alur kerja dengan BPMN, pengelolaan database relasional berskala besar menggunakan MySQL dan Laravel, hingga pembangunan aplikasi terintegrasi seperti sistem akademik dan platform POS inventaris.</p>
+      <p>Selain eksekusi teknis, saya berpengalaman memimpin tim sebagai Project Manager dalam proyek organisasi serta mendalami analisis data dan keamanan siber untuk membangun solusi digital yang andal.</p>
+    </div>
+
+    <div>
+      <h3 class="text-xl font-semibold">Skills</h3>
+      <ul class="mt-4 flex flex-wrap gap-3">
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">HTML</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">CSS</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">JavaScript</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">Tailwind CSS</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">React</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">Python</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">MySQL</li>
+        <li class="rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-secondary hover:bg-primary hover:text-white">BPMN</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="proyek" class="bg-white">
+  <div class="mx-auto max-w-6xl px-4 py-16 md:py-24">
+    <h2 class="text-3xl font-bold">Proyek</h2>
+
+    <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <article class="overflow-hidden rounded-xl border bg-white shadow-sm hover:-translate-y-1 hover:shadow-lg">
+        <div class="flex h-44 items-center justify-center bg-gradient-to-br from-primary to-secondary text-white/80">Gambar proyek</div>
+        <div class="p-6">
+          <h3 class="text-lg font-semibold">Sistem Informasi Akademik</h3>
+          <p class="mt-2 text-sm leading-relaxed">Aplikasi web Laravel & MySQL untuk mengelola relasi data dosen, jadwal, nilai, dan 100.000+ data mahasiswa.</p>
+          <a href="#" class="mt-5 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Lihat Detail</a>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-xl border bg-white shadow-sm hover:-translate-y-1 hover:shadow-lg">
+        <div class="flex h-44 items-center justify-center bg-gradient-to-br from-secondary to-gray-900 text-white/80">Gambar proyek</div>
+        <div class="p-6">
+          <h3 class="text-lg font-semibold">Sistem POS & Inventaris Gudang</h3>
+          <p class="mt-2 text-sm leading-relaxed">Aplikasi kasir dan pelacakan stok barang terintegrasi untuk menekan selisih stok fisik dan pencatatan gudang.</p>
+          <a href="#" class="mt-5 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Lihat Detail</a>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-xl border bg-white shadow-sm hover:-translate-y-1 hover:shadow-lg">
+        <div class="flex h-44 items-center justify-center bg-gradient-to-br from-gray-800 to-primary text-white/80">Gambar proyek</div>
+        <div class="p-6">
+          <h3 class="text-lg font-semibold">Platform Pemesanan Kantin & Analisis BPMN</h3>
+          <p class="mt-2 text-sm leading-relaxed">Digitalisasi alur pemesanan kantin yang dirancang dari pemetaan proses bisnis (BPMN) dan observasi alur kerja.</p>
+          <a href="#" class="mt-5 inline-block rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Lihat Detail</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer id="kontak" class="bg-gray-900 text-gray-300">
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-3">
+
+    <div>
+      <h3 class="text-lg font-semibold text-white">Kontak</h3>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li>2500016041@webmail.uad.ac.id</li>
+        <li>+62 821 7775 7710</li>
+        <li>Yogyakarta, Indonesia</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-lg font-semibold text-white">Navigasi</h3>
+      <ul class="mt-4 space-y-2 text-sm">
+        <li><a href="#home" class="hover:text-primary focus:underline">Home</a></li>
+        <li><a href="#tentang" class="hover:text-primary focus:underline">Tentang</a></li>
+        <li><a href="#proyek" class="hover:text-primary focus:underline">Proyek</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-lg font-semibold text-white">Media Sosial</h3>
+      <ul class="mt-4 flex gap-3">
+        <li><a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-xs font-semibold hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-primary">IG</a></li>
+        <li><a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-xs font-semibold hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-primary">X</a></li>
+        <li><a href="#" class="flex h-10 w-10 items-center justify-center rounded-full bg-gray-800 text-xs font-semibold hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-primary">TT</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="border-t border-white/10 py-5 text-center text-xs">© 2026 Muhammad Sabriannov</p>
+</footer>
+
+</body>
+</html>
